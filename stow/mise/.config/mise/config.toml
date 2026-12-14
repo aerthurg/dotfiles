@@ -3,7 +3,10 @@ rust = "latest"
 uv = "latest"
 node = "lts"
 python = "3.12"
-ruby = "latest"
+go = "latest"
+erlang = "latest"
+elixir = "latest"
+zig = "latest"
 
 [settings]
 experimental = true
