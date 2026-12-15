@@ -83,3 +83,4 @@ seahorse
 opencode
 postgresql-libs
 sqlite
+openssh
