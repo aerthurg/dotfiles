@@ -11,6 +11,6 @@ log_info "Enabling system services..."
 sudo systemctl enable bluetooth
 sudo systemctl enable ly@tty2
 sudo systemctl enable docker.service
-sudo systemctl enable ssh-agent
+sudo systemctl --global enable ssh-agent
 
 log_success "System configuration and services enabled successfully!"
