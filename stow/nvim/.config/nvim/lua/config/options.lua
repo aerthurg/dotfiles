@@ -4,5 +4,3 @@
 
 vim.opt.conceallevel = 2
 vim.opt.concealcursor = "nvic"
-vim.g.lazyvim_ruby_lsp = "ruby_lsp"
-vim.g.lazyvim_ruby_formatter = "rubocop"
