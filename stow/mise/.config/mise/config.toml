@@ -1,11 +1,9 @@
 [tools]
-rust = "latest"
 uv = "latest"
 node = "lts"
 python = "3.12"
 go = "latest"
 zig = "latest"
-ruby = "latest"
 
 [settings]
 experimental = true
