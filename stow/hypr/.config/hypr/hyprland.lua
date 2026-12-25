@@ -49,6 +49,7 @@ hl.monitor({
 local terminal = "ghostty"
 local fileManager = "nemo"
 local browser = "chromium"
+local supernotes = "chromium --app=https://my.supernotes.app/"
 local menu = "rofi -show drun -show-icons"
 local runner = "rofi -show run"
 
@@ -63,7 +64,6 @@ local runner = "rofi -show run"
 --
 hl.on("hyprland.start", function()
 	hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP SSH_ASKPASS")
-	hl.exec_cmd("systemctl --user start gnome-keyring-daemon.service")
 	hl.exec_cmd("waybar")
 	hl.exec_cmd("wpaperd -d")
 	hl.exec_cmd("hypridle")
@@ -282,6 +282,7 @@ local secondMod = "SUPER + SHIFT"
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
+hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(supernotes))
 hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(menu))
 hl.bind(secondMod .. " + Space", hl.dsp.exec_cmd(runner))
 hl.bind(secondMod .. " + P", hl.dsp.exec_cmd("hyprshot -m region --clipboard-only"))
