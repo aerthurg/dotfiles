@@ -84,3 +84,4 @@ opencode
 postgresql-libs
 sqlite
 openssh
+fd
