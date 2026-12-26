@@ -3,7 +3,7 @@ uv = "latest"
 node = "lts"
 python = "3.12"
 go = "latest"
-zig = "latest"
+rust = "latest"
 
 [settings]
 experimental = true
